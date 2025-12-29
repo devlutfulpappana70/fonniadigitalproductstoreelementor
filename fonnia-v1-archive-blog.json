@@ -1,0 +1,279 @@
+{
+    "version": "0.4",
+    "title": "Fonnia V1 &#8211; Archive Blog",
+    "type": "archive",
+    "metadata": {
+        "template_type": "archive-blog",
+        "include_in_zip": "1",
+        "elementor_pro_required": "1",
+        "elementor_library_type": "archive",
+        "elementor_pro_conditions": [
+            "include\/archive"
+        ],
+        "additional_template_information": [
+            "This is a \"Archive\" template for Elementor Pro.",
+            "This template will display on: All Archives."
+        ],
+        "wp_page_template": "default"
+    },
+    "content": [
+        {
+            "id": "76b3599d",
+            "settings": {
+                "layout": "full_width",
+                "gap": "no",
+                "_ob_glider_nav_pos_y_alt": "50% - 25px",
+                "_ob_glider_nav_pos_x_prev_alt": "0%",
+                "_ob_glider_nav_pos_x_next_alt": "0%"
+            },
+            "elements": [
+                {
+                    "id": "3b291411",
+                    "settings": {
+                        "_column_size": 100,
+                        "_inline_size": null
+                    },
+                    "elements": [
+                        {
+                            "id": "555138d2",
+                            "settings": {
+                                "_skin": "folio",
+                                "slider_size_ratio": {
+                                    "width": "16",
+                                    "height": "6"
+                                },
+                                "background_image_toggle": "yes",
+                                "background_image_position": "center center",
+                                "background_image_repeat": "no-repeat",
+                                "background_image_size": "cover",
+                                "show_logo": "",
+                                "show_menu": "",
+                                "show_offcanvas": "",
+                                "button_text": "Read More",
+                                "show_social_icon": "",
+                                "show_meta": "",
+                                "show_comments": "",
+                                "logo_text": "Brand",
+                                "menus": [
+                                    {
+                                        "menu_title": "About",
+                                        "_id": "2e80cb5"
+                                    },
+                                    {
+                                        "menu_title": "Projects",
+                                        "_id": "e40b68d"
+                                    },
+                                    {
+                                        "menu_title": "Services",
+                                        "_id": "de8ef02"
+                                    },
+                                    {
+                                        "menu_title": "Contacts",
+                                        "_id": "8281797"
+                                    }
+                                ],
+                                "offcanvas_custom_id": "#bdt-custom-offcanvas",
+                                "post_source": "by_name",
+                                "social_link_list": [
+                                    {
+                                        "social_link": "#",
+                                        "social_icon": {
+                                            "value": "fab fa-facebook-f",
+                                            "library": "fa-brands"
+                                        },
+                                        "social_link_title": "Facebook",
+                                        "_id": "8a1ddda"
+                                    },
+                                    {
+                                        "social_link": "#",
+                                        "social_icon": {
+                                            "value": "fab fa-twitter",
+                                            "library": "fa-brands"
+                                        },
+                                        "social_link_title": "Twitter",
+                                        "_id": "802bf11"
+                                    },
+                                    {
+                                        "social_link": "#",
+                                        "social_icon": {
+                                            "value": "fab fa-instagram",
+                                            "library": "fa-brands"
+                                        },
+                                        "social_link_title": "Instagram",
+                                        "_id": "abe7dd4"
+                                    }
+                                ],
+                                "scroll_button_text": "Scroll Down",
+                                "section_id": "my-header",
+                                "kenburns_animation": "yes",
+                                "kenburns_reverse": "yes",
+                                "category_border_radius": {
+                                    "unit": "px",
+                                    "top": "2",
+                                    "right": "2",
+                                    "bottom": "2",
+                                    "left": "2",
+                                    "isLinked": true
+                                },
+                                "admin_meta_title_color": "#02010100",
+                                "meta_content_background_background": "classic",
+                                "meta_content_background_color": "#02010100",
+                                "__globals__": {
+                                    "overlay_color": "",
+                                    "title_typography_typography": "globals\/typography?id=583e54c",
+                                    "excerpt_typography_typography": "globals\/typography?id=b2ce6af",
+                                    "category_icon_background_color": "globals\/colors?id=a185853",
+                                    "category_icon_color": "globals\/colors?id=a291686",
+                                    "category_typography_typography": "globals\/typography?id=112b6c4"
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "prime-slider-blog",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        },
+        {
+            "id": "52bd1cc",
+            "settings": {
+                "_ob_glider_nav_pos_y_alt": "50% - 25px",
+                "_ob_glider_nav_pos_x_prev_alt": "0%",
+                "_ob_glider_nav_pos_x_next_alt": "0%",
+                "padding": {
+                    "unit": "em",
+                    "top": "3",
+                    "right": "0",
+                    "bottom": "5",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "em",
+                    "top": "2",
+                    "right": "2",
+                    "bottom": "5",
+                    "left": "2",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "em",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "animation": "fadeIn",
+                "animation_duration": "slow"
+            },
+            "elements": [
+                {
+                    "id": "98c1be5",
+                    "settings": {
+                        "_column_size": 100,
+                        "_inline_size": null,
+                        "padding_mobile": {
+                            "unit": "em",
+                            "top": "2",
+                            "right": "2",
+                            "bottom": "2",
+                            "left": "2",
+                            "isLinked": true
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "28fb89e7",
+                            "settings": {
+                                "title": "Add Your Heading Text Here",
+                                "align": "center",
+                                "__dynamic__": {
+                                    "title": "[elementor-tag id=\"faa084e\" name=\"archive-title\" settings=\"%7B%7D\"]"
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "48d985cc",
+                            "settings": {
+                                "archive_classic_columns": "2",
+                                "archive_classic_item_ratio_mobile": {
+                                    "unit": "px",
+                                    "size": 0.66000000000000003108624468950438313186168670654296875,
+                                    "sizes": []
+                                },
+                                "archive_classic_meta_separator": ".",
+                                "archive_classic_show_read_more": "",
+                                "archive_classic_read_more_text": "Read More \u00bb",
+                                "archive_cards_meta_separator": "\u2022",
+                                "archive_cards_read_more_text": "Read More \u00bb",
+                                "archive_full_content_meta_separator": "\/\/\/",
+                                "archive_classic_column_gap": {
+                                    "unit": "px",
+                                    "size": 20,
+                                    "sizes": []
+                                },
+                                "archive_classic_row_gap": {
+                                    "unit": "px",
+                                    "size": 20,
+                                    "sizes": []
+                                },
+                                "archive_classic_img_border_radius": {
+                                    "unit": "px",
+                                    "top": "2",
+                                    "right": "2",
+                                    "bottom": "2",
+                                    "left": "2",
+                                    "isLinked": true
+                                },
+                                "archive_classic_title_spacing": {
+                                    "unit": "px",
+                                    "size": 14,
+                                    "sizes": []
+                                },
+                                "archive_classic_meta_spacing": {
+                                    "unit": "px",
+                                    "size": 14,
+                                    "sizes": []
+                                },
+                                "archive_classic_excerpt_spacing": {
+                                    "unit": "px",
+                                    "size": 30,
+                                    "sizes": []
+                                },
+                                "pagination_page_limit": "5",
+                                "pagination_prev_label": "&laquo; Previous",
+                                "pagination_next_label": "Next &raquo;",
+                                "nothing_found_message": "It seems we can't find what you're looking for.",
+                                "__globals__": {
+                                    "archive_classic_title_typography_typography": "globals\/typography?id=83682a1",
+                                    "archive_classic_meta_typography_typography": "globals\/typography?id=69c152f",
+                                    "archive_classic_meta_color": "globals\/colors?id=a185853",
+                                    "archive_classic_excerpt_typography_typography": "globals\/typography?id=b2ce6af"
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "archive-posts",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        }
+    ]
+}

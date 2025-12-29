@@ -1,0 +1,1884 @@
+{
+    "version": "0.4",
+    "title": "Team",
+    "type": "page",
+    "metadata": {
+        "template_type": "single-page",
+        "include_in_zip": "1",
+        "elementor_pro_required": "1",
+        "wp_page_template": "elementor_header_footer"
+    },
+    "content": [
+        {
+            "id": "7ee912c0",
+            "settings": {
+                "content_position": "middle",
+                "_ob_glider_nav_pos_y_alt": "50% - 25px",
+                "_ob_glider_nav_pos_x_prev_alt": "0%",
+                "_ob_glider_nav_pos_x_next_alt": "0%",
+                "structure": "20",
+                "background_background": "gradient",
+                "background_gradient_angle": {
+                    "unit": "deg",
+                    "size": 135,
+                    "sizes": []
+                },
+                "padding": {
+                    "unit": "em",
+                    "top": "3",
+                    "right": "0",
+                    "bottom": "3",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "em",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "reverse_order_mobile": "reverse-mobile",
+                "__globals__": {
+                    "background_color": "globals\/colors?id=308e809",
+                    "background_color_b": "globals\/colors?id=a291686"
+                }
+            },
+            "elements": [
+                {
+                    "id": "300d2d27",
+                    "settings": {
+                        "_column_size": 50,
+                        "_inline_size": null,
+                        "padding": {
+                            "unit": "em",
+                            "top": "3",
+                            "right": "3",
+                            "bottom": "3",
+                            "left": "3",
+                            "isLinked": true
+                        },
+                        "padding_mobile": {
+                            "unit": "em",
+                            "top": "2",
+                            "right": "2",
+                            "bottom": "2",
+                            "left": "2",
+                            "isLinked": true
+                        },
+                        "animation": "fadeInLeft"
+                    },
+                    "elements": [
+                        {
+                            "id": "be4f7da",
+                            "settings": {
+                                "title": "Add Your Heading Text Here",
+                                "header_size": "h1",
+                                "align_mobile": "center",
+                                "__dynamic__": {
+                                    "title": "[elementor-tag id=\"85d84cf\" name=\"post-title\" settings=\"%7B%7D\"]"
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "61320607",
+                            "settings": {
+                                "align_mobile": "center"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-editor",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                },
+                {
+                    "id": "1f319a2a",
+                    "settings": {
+                        "_column_size": 50,
+                        "_inline_size": null,
+                        "padding": {
+                            "unit": "em",
+                            "top": "3",
+                            "right": "3",
+                            "bottom": "3",
+                            "left": "3",
+                            "isLinked": true
+                        },
+                        "padding_mobile": {
+                            "unit": "em",
+                            "top": "2",
+                            "right": "2",
+                            "bottom": "2",
+                            "left": "2",
+                            "isLinked": true
+                        },
+                        "animation": "fadeInRight"
+                    },
+                    "elements": [
+                        {
+                            "id": "419501c1",
+                            "settings": {
+                                "view": "inline",
+                                "icon_list": [
+                                    {
+                                        "text": "Home",
+                                        "selected_icon": {
+                                            "value": "",
+                                            "library": ""
+                                        },
+                                        "_id": "fe533a6"
+                                    },
+                                    {
+                                        "text": "List Item #2",
+                                        "selected_icon": {
+                                            "value": "fas fa-chevron-right",
+                                            "library": "fa-solid"
+                                        },
+                                        "_id": "66a4d18",
+                                        "__dynamic__": {
+                                            "text": "[elementor-tag id=\"2c97cca\" name=\"post-title\" settings=\"%7B%7D\"]"
+                                        }
+                                    }
+                                ],
+                                "space_between": {
+                                    "unit": "px",
+                                    "size": 16,
+                                    "sizes": []
+                                },
+                                "icon_align": "right",
+                                "icon_align_mobile": "center",
+                                "text_indent": {
+                                    "unit": "px",
+                                    "size": 16,
+                                    "sizes": []
+                                },
+                                "__globals__": {
+                                    "icon_typography_typography": "globals\/typography?id=7044a64",
+                                    "icon_color": "globals\/colors?id=a185853"
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "icon-list",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        },
+        {
+            "id": "46d7bfc",
+            "settings": {
+                "_ob_glider_nav_pos_y_alt": "50% - 25px",
+                "_ob_glider_nav_pos_x_prev_alt": "0%",
+                "_ob_glider_nav_pos_x_next_alt": "0%",
+                "padding": {
+                    "unit": "em",
+                    "top": "7",
+                    "right": "0",
+                    "bottom": "7",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "em",
+                    "top": "2",
+                    "right": "1",
+                    "bottom": "2",
+                    "left": "1",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "2e472ba6",
+                    "settings": {
+                        "_column_size": 100,
+                        "_inline_size": null
+                    },
+                    "elements": [
+                        {
+                            "id": "12eab3ef",
+                            "settings": {
+                                "title": "Our Team",
+                                "header_size": "h6",
+                                "align": "center",
+                                "_animation": "fadeInDown"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "5e0ea28a",
+                            "settings": {
+                                "title": "Awesome Behind Us",
+                                "align": "center",
+                                "_animation": "fadeInDown"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "3c7e3eb3",
+                            "settings": {
+                                "editor": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.\u00a0<\/p>",
+                                "align": "center",
+                                "_animation": "fadeInUp"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-editor",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "e78f9f4",
+                            "settings": {
+                                "_ob_bbad_inner_width": "100%",
+                                "_ob_glider_nav_pos_y_alt": "50% - 25px",
+                                "_ob_glider_nav_pos_x_prev_alt": "0%",
+                                "_ob_glider_nav_pos_x_next_alt": "0%",
+                                "structure": "40",
+                                "animation": "fadeInUp"
+                            },
+                            "elements": [
+                                {
+                                    "id": "4b27136f",
+                                    "settings": {
+                                        "_column_size": 25,
+                                        "_inline_size": null,
+                                        "_inline_size_tablet": 50
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "130af54b",
+                                            "settings": {
+                                                "ekit_team_style": "long_height_hover",
+                                                "ekit_team_image": {
+                                                    "url": "https:\/\/kits.moxcreative.com\/fonnia\/wp-content\/uploads\/sites\/9\/2021\/09\/img_1-1.png",
+                                                    "id": 646,
+                                                    "alt": "",
+                                                    "source": "library"
+                                                },
+                                                "ekit_team_thumbnail_size": "full",
+                                                "ekit_team_name": "Mark Havens",
+                                                "ekit_team_position": "Founder",
+                                                "ekit_team_short_description": "A small river named Duden flows by their place and supplies it with the necessary",
+                                                "ekit_team_social_icons": [
+                                                    {
+                                                        "ekit_team_label": "Facebook",
+                                                        "_id": "cca66e5",
+                                                        "ekit_team_link": {
+                                                            "url": "#",
+                                                            "is_external": "",
+                                                            "nofollow": "",
+                                                            "custom_attributes": ""
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_color": "globals\/colors?id=a185853",
+                                                            "ekit_team_socialmedia_icon_hover_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=a185853"
+                                                        }
+                                                    },
+                                                    {
+                                                        "ekit_team_label": "Linkedin",
+                                                        "ekit_team_icons": {
+                                                            "value": "icon icon-linkedin",
+                                                            "library": "ekiticons"
+                                                        },
+                                                        "_id": "e2bb9bb",
+                                                        "ekit_team_link": {
+                                                            "url": "#",
+                                                            "is_external": "",
+                                                            "nofollow": "",
+                                                            "custom_attributes": ""
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_team_socialmedia_icon_color": "globals\/colors?id=a185853",
+                                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=a185853"
+                                                        }
+                                                    },
+                                                    {
+                                                        "ekit_team_label": "Email",
+                                                        "ekit_team_icons": {
+                                                            "value": "fas fa-envelope",
+                                                            "library": "fa-solid"
+                                                        },
+                                                        "_id": "003fc25",
+                                                        "ekit_team_link": {
+                                                            "url": "#",
+                                                            "is_external": "",
+                                                            "nofollow": "",
+                                                            "custom_attributes": ""
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_team_socialmedia_icon_color": "globals\/colors?id=a185853",
+                                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=a185853"
+                                                        }
+                                                    }
+                                                ],
+                                                "ekit_team_description": "A small river named Duden flows by their place and supplies it with the necessary",
+                                                "ekit_team_phone": "+1 (859) 254-6589",
+                                                "ekit_team_email": "info@example.com",
+                                                "ekit_team_close_icon_changes": {
+                                                    "value": "icon icon-cross",
+                                                    "library": "ekiticons"
+                                                },
+                                                "ekit_team_background_content_normal_background": "classic",
+                                                "ekit_team_background_content_normal_color": "#E3E3E3",
+                                                "ekit_team_content_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "2",
+                                                    "right": "2",
+                                                    "bottom": "2",
+                                                    "left": "2",
+                                                    "isLinked": true
+                                                },
+                                                "ekit_team_modal_name_margin_bottom": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "ekit_team_modal_position_margin_bottom": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "modal_desc_margin_bottom": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "ekit_team_icon_secondary_color_normal": "#02010100",
+                                                "ekit_team_hover_background_color": "#02010100",
+                                                "__globals__": {
+                                                    "ekit_team_background_content_normal_color": "",
+                                                    "ekit_team_name_typography_typography": "globals\/typography?id=83682a1",
+                                                    "ekit_team_position_typography_typography": "globals\/typography?id=84ca66e",
+                                                    "ekit_team_icon_primary_color": "globals\/colors?id=a185853",
+                                                    "ekit_team_hover_primary_color": "globals\/colors?id=bff7617",
+                                                    "ekit_team_modal_name_typography_typography": "globals\/typography?id=83682a1",
+                                                    "ekit_team_modal_name_color": "globals\/colors?id=dea41e4",
+                                                    "ekit_team_modal_position_typography_typography": "globals\/typography?id=84ca66e",
+                                                    "ekit_team_modal_position_color": "globals\/colors?id=a185853",
+                                                    "modal_desc_font_typography": "globals\/typography?id=b2ce6af",
+                                                    "ekit_team_info_typography_typography": "globals\/typography?id=69c152f"
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "elementskit-team",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "column"
+                                },
+                                {
+                                    "id": "176167a6",
+                                    "settings": {
+                                        "_column_size": 25,
+                                        "_inline_size": null,
+                                        "_inline_size_tablet": 50
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "3c12e008",
+                                            "settings": {
+                                                "ekit_team_style": "long_height_hover",
+                                                "ekit_team_image": {
+                                                    "url": "https:\/\/kits.moxcreative.com\/fonnia\/wp-content\/uploads\/sites\/9\/2021\/09\/img_2-1.png",
+                                                    "id": 647,
+                                                    "alt": "",
+                                                    "source": "library"
+                                                },
+                                                "ekit_team_thumbnail_size": "full",
+                                                "ekit_team_name": "Jennie Godina",
+                                                "ekit_team_position": "Co-Founder",
+                                                "ekit_team_short_description": "A small river named Duden flows by their place and supplies it with the necessary",
+                                                "ekit_team_social_icons": [
+                                                    {
+                                                        "ekit_team_label": "Facebook",
+                                                        "_id": "cca66e5",
+                                                        "ekit_team_link": {
+                                                            "url": "#",
+                                                            "is_external": "",
+                                                            "nofollow": "",
+                                                            "custom_attributes": ""
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_color": "globals\/colors?id=a185853",
+                                                            "ekit_team_socialmedia_icon_hover_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=a185853"
+                                                        }
+                                                    },
+                                                    {
+                                                        "ekit_team_label": "Linkedin",
+                                                        "ekit_team_icons": {
+                                                            "value": "icon icon-linkedin",
+                                                            "library": "ekiticons"
+                                                        },
+                                                        "_id": "e2bb9bb",
+                                                        "ekit_team_link": {
+                                                            "url": "#",
+                                                            "is_external": "",
+                                                            "nofollow": "",
+                                                            "custom_attributes": ""
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_team_socialmedia_icon_color": "globals\/colors?id=a185853",
+                                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=a185853"
+                                                        }
+                                                    },
+                                                    {
+                                                        "ekit_team_label": "Email",
+                                                        "ekit_team_icons": {
+                                                            "value": "fas fa-envelope",
+                                                            "library": "fa-solid"
+                                                        },
+                                                        "_id": "003fc25",
+                                                        "ekit_team_link": {
+                                                            "url": "#",
+                                                            "is_external": "",
+                                                            "nofollow": "",
+                                                            "custom_attributes": ""
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_team_socialmedia_icon_color": "globals\/colors?id=a185853",
+                                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=a185853"
+                                                        }
+                                                    }
+                                                ],
+                                                "ekit_team_description": "A small river named Duden flows by their place and supplies it with the necessary",
+                                                "ekit_team_phone": "+1 (859) 254-6589",
+                                                "ekit_team_email": "info@example.com",
+                                                "ekit_team_close_icon_changes": {
+                                                    "value": "icon icon-cross",
+                                                    "library": "ekiticons"
+                                                },
+                                                "ekit_team_background_content_normal_background": "classic",
+                                                "ekit_team_background_content_normal_color": "#E3E3E3",
+                                                "ekit_team_content_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "2",
+                                                    "right": "2",
+                                                    "bottom": "2",
+                                                    "left": "2",
+                                                    "isLinked": true
+                                                },
+                                                "ekit_team_modal_name_margin_bottom": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "ekit_team_modal_position_margin_bottom": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "modal_desc_margin_bottom": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "ekit_team_icon_secondary_color_normal": "#02010100",
+                                                "ekit_team_hover_background_color": "#02010100",
+                                                "__globals__": {
+                                                    "ekit_team_background_content_normal_color": "",
+                                                    "ekit_team_name_typography_typography": "globals\/typography?id=83682a1",
+                                                    "ekit_team_position_typography_typography": "globals\/typography?id=84ca66e",
+                                                    "ekit_team_icon_primary_color": "globals\/colors?id=a185853",
+                                                    "ekit_team_hover_primary_color": "globals\/colors?id=bff7617",
+                                                    "ekit_team_modal_name_typography_typography": "globals\/typography?id=83682a1",
+                                                    "ekit_team_modal_name_color": "globals\/colors?id=dea41e4",
+                                                    "ekit_team_modal_position_typography_typography": "globals\/typography?id=84ca66e",
+                                                    "ekit_team_modal_position_color": "globals\/colors?id=a185853",
+                                                    "modal_desc_font_typography": "globals\/typography?id=b2ce6af",
+                                                    "ekit_team_info_typography_typography": "globals\/typography?id=69c152f"
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "elementskit-team",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "column"
+                                },
+                                {
+                                    "id": "35bab1ea",
+                                    "settings": {
+                                        "_column_size": 25,
+                                        "_inline_size": null,
+                                        "_inline_size_tablet": 50
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "1813a1a6",
+                                            "settings": {
+                                                "ekit_team_style": "long_height_hover",
+                                                "ekit_team_image": {
+                                                    "url": "https:\/\/kits.moxcreative.com\/fonnia\/wp-content\/uploads\/sites\/9\/2021\/09\/img_6-1.png",
+                                                    "id": 651,
+                                                    "alt": "",
+                                                    "source": "library"
+                                                },
+                                                "ekit_team_thumbnail_size": "full",
+                                                "ekit_team_name": "Henry Gibbs",
+                                                "ekit_team_position": "Font Designer",
+                                                "ekit_team_short_description": "A small river named Duden flows by their place and supplies it with the necessary",
+                                                "ekit_team_social_icons": [
+                                                    {
+                                                        "ekit_team_label": "Facebook",
+                                                        "_id": "cca66e5",
+                                                        "ekit_team_link": {
+                                                            "url": "#",
+                                                            "is_external": "",
+                                                            "nofollow": "",
+                                                            "custom_attributes": ""
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_color": "globals\/colors?id=a185853",
+                                                            "ekit_team_socialmedia_icon_hover_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=a185853"
+                                                        }
+                                                    },
+                                                    {
+                                                        "ekit_team_label": "Linkedin",
+                                                        "ekit_team_icons": {
+                                                            "value": "icon icon-linkedin",
+                                                            "library": "ekiticons"
+                                                        },
+                                                        "_id": "e2bb9bb",
+                                                        "ekit_team_link": {
+                                                            "url": "#",
+                                                            "is_external": "",
+                                                            "nofollow": "",
+                                                            "custom_attributes": ""
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_team_socialmedia_icon_color": "globals\/colors?id=a185853",
+                                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=a185853"
+                                                        }
+                                                    },
+                                                    {
+                                                        "ekit_team_label": "Email",
+                                                        "ekit_team_icons": {
+                                                            "value": "fas fa-envelope",
+                                                            "library": "fa-solid"
+                                                        },
+                                                        "_id": "003fc25",
+                                                        "ekit_team_link": {
+                                                            "url": "#",
+                                                            "is_external": "",
+                                                            "nofollow": "",
+                                                            "custom_attributes": ""
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_team_socialmedia_icon_color": "globals\/colors?id=a185853",
+                                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=a185853"
+                                                        }
+                                                    }
+                                                ],
+                                                "ekit_team_description": "A small river named Duden flows by their place and supplies it with the necessary",
+                                                "ekit_team_phone": "+1 (859) 254-6589",
+                                                "ekit_team_email": "info@example.com",
+                                                "ekit_team_close_icon_changes": {
+                                                    "value": "icon icon-cross",
+                                                    "library": "ekiticons"
+                                                },
+                                                "ekit_team_background_content_normal_background": "classic",
+                                                "ekit_team_background_content_normal_color": "#E3E3E3",
+                                                "ekit_team_content_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "2",
+                                                    "right": "2",
+                                                    "bottom": "2",
+                                                    "left": "2",
+                                                    "isLinked": true
+                                                },
+                                                "ekit_team_modal_name_margin_bottom": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "ekit_team_modal_position_margin_bottom": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "modal_desc_margin_bottom": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "ekit_team_icon_secondary_color_normal": "#02010100",
+                                                "ekit_team_hover_background_color": "#02010100",
+                                                "__globals__": {
+                                                    "ekit_team_background_content_normal_color": "",
+                                                    "ekit_team_name_typography_typography": "globals\/typography?id=83682a1",
+                                                    "ekit_team_position_typography_typography": "globals\/typography?id=84ca66e",
+                                                    "ekit_team_icon_primary_color": "globals\/colors?id=a185853",
+                                                    "ekit_team_hover_primary_color": "globals\/colors?id=bff7617",
+                                                    "ekit_team_modal_name_typography_typography": "globals\/typography?id=83682a1",
+                                                    "ekit_team_modal_name_color": "globals\/colors?id=dea41e4",
+                                                    "ekit_team_modal_position_typography_typography": "globals\/typography?id=84ca66e",
+                                                    "ekit_team_modal_position_color": "globals\/colors?id=a185853",
+                                                    "modal_desc_font_typography": "globals\/typography?id=b2ce6af",
+                                                    "ekit_team_info_typography_typography": "globals\/typography?id=69c152f"
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "elementskit-team",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "column"
+                                },
+                                {
+                                    "id": "31a2f265",
+                                    "settings": {
+                                        "_column_size": 25,
+                                        "_inline_size": null,
+                                        "_inline_size_tablet": 50
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "6ded54d5",
+                                            "settings": {
+                                                "ekit_team_style": "long_height_hover",
+                                                "ekit_team_image": {
+                                                    "url": "https:\/\/kits.moxcreative.com\/fonnia\/wp-content\/uploads\/sites\/9\/2021\/09\/img_9-1.png",
+                                                    "id": 654,
+                                                    "alt": "",
+                                                    "source": "library"
+                                                },
+                                                "ekit_team_thumbnail_size": "full",
+                                                "ekit_team_name": "Annie Hopkins",
+                                                "ekit_team_position": "Graphics Designer",
+                                                "ekit_team_short_description": "A small river named Duden flows by their place and supplies it with the necessary",
+                                                "ekit_team_social_icons": [
+                                                    {
+                                                        "ekit_team_label": "Facebook",
+                                                        "_id": "cca66e5",
+                                                        "ekit_team_link": {
+                                                            "url": "#",
+                                                            "is_external": "",
+                                                            "nofollow": "",
+                                                            "custom_attributes": ""
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_color": "globals\/colors?id=a185853",
+                                                            "ekit_team_socialmedia_icon_hover_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=a185853"
+                                                        }
+                                                    },
+                                                    {
+                                                        "ekit_team_label": "Linkedin",
+                                                        "ekit_team_icons": {
+                                                            "value": "icon icon-linkedin",
+                                                            "library": "ekiticons"
+                                                        },
+                                                        "_id": "e2bb9bb",
+                                                        "ekit_team_link": {
+                                                            "url": "#",
+                                                            "is_external": "",
+                                                            "nofollow": "",
+                                                            "custom_attributes": ""
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_team_socialmedia_icon_color": "globals\/colors?id=a185853",
+                                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=a185853"
+                                                        }
+                                                    },
+                                                    {
+                                                        "ekit_team_label": "Email",
+                                                        "ekit_team_icons": {
+                                                            "value": "fas fa-envelope",
+                                                            "library": "fa-solid"
+                                                        },
+                                                        "_id": "003fc25",
+                                                        "ekit_team_link": {
+                                                            "url": "#",
+                                                            "is_external": "",
+                                                            "nofollow": "",
+                                                            "custom_attributes": ""
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_team_socialmedia_icon_color": "globals\/colors?id=a185853",
+                                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=a185853"
+                                                        }
+                                                    }
+                                                ],
+                                                "ekit_team_description": "A small river named Duden flows by their place and supplies it with the necessary",
+                                                "ekit_team_phone": "+1 (859) 254-6589",
+                                                "ekit_team_email": "info@example.com",
+                                                "ekit_team_close_icon_changes": {
+                                                    "value": "icon icon-cross",
+                                                    "library": "ekiticons"
+                                                },
+                                                "ekit_team_background_content_normal_background": "classic",
+                                                "ekit_team_background_content_normal_color": "#E3E3E3",
+                                                "ekit_team_content_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "2",
+                                                    "right": "2",
+                                                    "bottom": "2",
+                                                    "left": "2",
+                                                    "isLinked": true
+                                                },
+                                                "ekit_team_modal_name_margin_bottom": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "ekit_team_modal_position_margin_bottom": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "modal_desc_margin_bottom": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "ekit_team_icon_secondary_color_normal": "#02010100",
+                                                "ekit_team_hover_background_color": "#02010100",
+                                                "__globals__": {
+                                                    "ekit_team_background_content_normal_color": "",
+                                                    "ekit_team_name_typography_typography": "globals\/typography?id=83682a1",
+                                                    "ekit_team_position_typography_typography": "globals\/typography?id=84ca66e",
+                                                    "ekit_team_icon_primary_color": "globals\/colors?id=a185853",
+                                                    "ekit_team_hover_primary_color": "globals\/colors?id=bff7617",
+                                                    "ekit_team_modal_name_typography_typography": "globals\/typography?id=83682a1",
+                                                    "ekit_team_modal_name_color": "globals\/colors?id=dea41e4",
+                                                    "ekit_team_modal_position_typography_typography": "globals\/typography?id=84ca66e",
+                                                    "ekit_team_modal_position_color": "globals\/colors?id=a185853",
+                                                    "modal_desc_font_typography": "globals\/typography?id=b2ce6af",
+                                                    "ekit_team_info_typography_typography": "globals\/typography?id=69c152f"
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "elementskit-team",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "column"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "section"
+                        },
+                        {
+                            "id": "435cf1d1",
+                            "settings": {
+                                "_ob_bbad_inner_width": "100%",
+                                "_ob_glider_nav_pos_y_alt": "50% - 25px",
+                                "_ob_glider_nav_pos_x_prev_alt": "0%",
+                                "_ob_glider_nav_pos_x_next_alt": "0%",
+                                "structure": "40",
+                                "animation": "fadeInUp"
+                            },
+                            "elements": [
+                                {
+                                    "id": "23574ff5",
+                                    "settings": {
+                                        "_column_size": 25,
+                                        "_inline_size": null,
+                                        "_inline_size_tablet": 50
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "1a06a1a0",
+                                            "settings": {
+                                                "ekit_team_style": "long_height_hover",
+                                                "ekit_team_image": {
+                                                    "url": "https:\/\/kits.moxcreative.com\/fonnia\/wp-content\/uploads\/sites\/9\/2021\/09\/img_8-1.png",
+                                                    "id": 653,
+                                                    "alt": "",
+                                                    "source": "library"
+                                                },
+                                                "ekit_team_thumbnail_size": "full",
+                                                "ekit_team_name": "Ralph Bauer",
+                                                "ekit_team_position": "Logo Designer",
+                                                "ekit_team_short_description": "A small river named Duden flows by their place and supplies it with the necessary",
+                                                "ekit_team_social_icons": [
+                                                    {
+                                                        "ekit_team_label": "Facebook",
+                                                        "_id": "cca66e5",
+                                                        "ekit_team_link": {
+                                                            "url": "#",
+                                                            "is_external": "",
+                                                            "nofollow": "",
+                                                            "custom_attributes": ""
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_color": "globals\/colors?id=a185853",
+                                                            "ekit_team_socialmedia_icon_hover_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=a185853"
+                                                        }
+                                                    },
+                                                    {
+                                                        "ekit_team_label": "Linkedin",
+                                                        "ekit_team_icons": {
+                                                            "value": "icon icon-linkedin",
+                                                            "library": "ekiticons"
+                                                        },
+                                                        "_id": "e2bb9bb",
+                                                        "ekit_team_link": {
+                                                            "url": "#",
+                                                            "is_external": "",
+                                                            "nofollow": "",
+                                                            "custom_attributes": ""
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_team_socialmedia_icon_color": "globals\/colors?id=a185853",
+                                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=a185853"
+                                                        }
+                                                    },
+                                                    {
+                                                        "ekit_team_label": "Email",
+                                                        "ekit_team_icons": {
+                                                            "value": "fas fa-envelope",
+                                                            "library": "fa-solid"
+                                                        },
+                                                        "_id": "003fc25",
+                                                        "ekit_team_link": {
+                                                            "url": "#",
+                                                            "is_external": "",
+                                                            "nofollow": "",
+                                                            "custom_attributes": ""
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_team_socialmedia_icon_color": "globals\/colors?id=a185853",
+                                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=a185853"
+                                                        }
+                                                    }
+                                                ],
+                                                "ekit_team_description": "A small river named Duden flows by their place and supplies it with the necessary",
+                                                "ekit_team_phone": "+1 (859) 254-6589",
+                                                "ekit_team_email": "info@example.com",
+                                                "ekit_team_close_icon_changes": {
+                                                    "value": "icon icon-cross",
+                                                    "library": "ekiticons"
+                                                },
+                                                "ekit_team_background_content_normal_background": "classic",
+                                                "ekit_team_background_content_normal_color": "#E3E3E3",
+                                                "ekit_team_content_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "2",
+                                                    "right": "2",
+                                                    "bottom": "2",
+                                                    "left": "2",
+                                                    "isLinked": true
+                                                },
+                                                "ekit_team_modal_name_margin_bottom": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "ekit_team_modal_position_margin_bottom": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "modal_desc_margin_bottom": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "ekit_team_icon_secondary_color_normal": "#02010100",
+                                                "ekit_team_hover_background_color": "#02010100",
+                                                "__globals__": {
+                                                    "ekit_team_background_content_normal_color": "",
+                                                    "ekit_team_name_typography_typography": "globals\/typography?id=83682a1",
+                                                    "ekit_team_position_typography_typography": "globals\/typography?id=84ca66e",
+                                                    "ekit_team_icon_primary_color": "globals\/colors?id=a185853",
+                                                    "ekit_team_hover_primary_color": "globals\/colors?id=bff7617",
+                                                    "ekit_team_modal_name_typography_typography": "globals\/typography?id=83682a1",
+                                                    "ekit_team_modal_name_color": "globals\/colors?id=dea41e4",
+                                                    "ekit_team_modal_position_typography_typography": "globals\/typography?id=84ca66e",
+                                                    "ekit_team_modal_position_color": "globals\/colors?id=a185853",
+                                                    "modal_desc_font_typography": "globals\/typography?id=b2ce6af",
+                                                    "ekit_team_info_typography_typography": "globals\/typography?id=69c152f"
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "elementskit-team",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "column"
+                                },
+                                {
+                                    "id": "5fbe9f21",
+                                    "settings": {
+                                        "_column_size": 25,
+                                        "_inline_size": null,
+                                        "_inline_size_tablet": 50
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "4b6295d9",
+                                            "settings": {
+                                                "ekit_team_style": "long_height_hover",
+                                                "ekit_team_image": {
+                                                    "url": "https:\/\/kits.moxcreative.com\/fonnia\/wp-content\/uploads\/sites\/9\/2021\/09\/img_4-1.png",
+                                                    "id": 649,
+                                                    "alt": "",
+                                                    "source": "library"
+                                                },
+                                                "ekit_team_thumbnail_size": "full",
+                                                "ekit_team_name": "Lauren Ballinger",
+                                                "ekit_team_position": "UI\/UX Designer",
+                                                "ekit_team_short_description": "A small river named Duden flows by their place and supplies it with the necessary",
+                                                "ekit_team_social_icons": [
+                                                    {
+                                                        "ekit_team_label": "Facebook",
+                                                        "_id": "cca66e5",
+                                                        "ekit_team_link": {
+                                                            "url": "#",
+                                                            "is_external": "",
+                                                            "nofollow": "",
+                                                            "custom_attributes": ""
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_color": "globals\/colors?id=a185853",
+                                                            "ekit_team_socialmedia_icon_hover_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=a185853"
+                                                        }
+                                                    },
+                                                    {
+                                                        "ekit_team_label": "Linkedin",
+                                                        "ekit_team_icons": {
+                                                            "value": "icon icon-linkedin",
+                                                            "library": "ekiticons"
+                                                        },
+                                                        "_id": "e2bb9bb",
+                                                        "ekit_team_link": {
+                                                            "url": "#",
+                                                            "is_external": "",
+                                                            "nofollow": "",
+                                                            "custom_attributes": ""
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_team_socialmedia_icon_color": "globals\/colors?id=a185853",
+                                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=a185853"
+                                                        }
+                                                    },
+                                                    {
+                                                        "ekit_team_label": "Email",
+                                                        "ekit_team_icons": {
+                                                            "value": "fas fa-envelope",
+                                                            "library": "fa-solid"
+                                                        },
+                                                        "_id": "003fc25",
+                                                        "ekit_team_link": {
+                                                            "url": "#",
+                                                            "is_external": "",
+                                                            "nofollow": "",
+                                                            "custom_attributes": ""
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_team_socialmedia_icon_color": "globals\/colors?id=a185853",
+                                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=a185853"
+                                                        }
+                                                    }
+                                                ],
+                                                "ekit_team_description": "A small river named Duden flows by their place and supplies it with the necessary",
+                                                "ekit_team_phone": "+1 (859) 254-6589",
+                                                "ekit_team_email": "info@example.com",
+                                                "ekit_team_close_icon_changes": {
+                                                    "value": "icon icon-cross",
+                                                    "library": "ekiticons"
+                                                },
+                                                "ekit_team_background_content_normal_background": "classic",
+                                                "ekit_team_background_content_normal_color": "#E3E3E3",
+                                                "ekit_team_content_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "2",
+                                                    "right": "2",
+                                                    "bottom": "2",
+                                                    "left": "2",
+                                                    "isLinked": true
+                                                },
+                                                "ekit_team_modal_name_margin_bottom": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "ekit_team_modal_position_margin_bottom": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "modal_desc_margin_bottom": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "ekit_team_icon_secondary_color_normal": "#02010100",
+                                                "ekit_team_hover_background_color": "#02010100",
+                                                "__globals__": {
+                                                    "ekit_team_background_content_normal_color": "",
+                                                    "ekit_team_name_typography_typography": "globals\/typography?id=83682a1",
+                                                    "ekit_team_position_typography_typography": "globals\/typography?id=84ca66e",
+                                                    "ekit_team_icon_primary_color": "globals\/colors?id=a185853",
+                                                    "ekit_team_hover_primary_color": "globals\/colors?id=bff7617",
+                                                    "ekit_team_modal_name_typography_typography": "globals\/typography?id=83682a1",
+                                                    "ekit_team_modal_name_color": "globals\/colors?id=dea41e4",
+                                                    "ekit_team_modal_position_typography_typography": "globals\/typography?id=84ca66e",
+                                                    "ekit_team_modal_position_color": "globals\/colors?id=a185853",
+                                                    "modal_desc_font_typography": "globals\/typography?id=b2ce6af",
+                                                    "ekit_team_info_typography_typography": "globals\/typography?id=69c152f"
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "elementskit-team",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "column"
+                                },
+                                {
+                                    "id": "c2afe75",
+                                    "settings": {
+                                        "_column_size": 25,
+                                        "_inline_size": null,
+                                        "_inline_size_tablet": 50
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "30c82d1",
+                                            "settings": {
+                                                "ekit_team_style": "long_height_hover",
+                                                "ekit_team_image": {
+                                                    "url": "https:\/\/kits.moxcreative.com\/fonnia\/wp-content\/uploads\/sites\/9\/2021\/09\/img_3-1.png",
+                                                    "id": 648,
+                                                    "alt": "",
+                                                    "source": "library"
+                                                },
+                                                "ekit_team_thumbnail_size": "full",
+                                                "ekit_team_name": "Elizabeth Morse",
+                                                "ekit_team_position": "Illustrator",
+                                                "ekit_team_short_description": "A small river named Duden flows by their place and supplies it with the necessary",
+                                                "ekit_team_social_icons": [
+                                                    {
+                                                        "ekit_team_label": "Facebook",
+                                                        "_id": "cca66e5",
+                                                        "ekit_team_link": {
+                                                            "url": "#",
+                                                            "is_external": "",
+                                                            "nofollow": "",
+                                                            "custom_attributes": ""
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_color": "globals\/colors?id=a185853",
+                                                            "ekit_team_socialmedia_icon_hover_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=a185853"
+                                                        }
+                                                    },
+                                                    {
+                                                        "ekit_team_label": "Linkedin",
+                                                        "ekit_team_icons": {
+                                                            "value": "icon icon-linkedin",
+                                                            "library": "ekiticons"
+                                                        },
+                                                        "_id": "e2bb9bb",
+                                                        "ekit_team_link": {
+                                                            "url": "#",
+                                                            "is_external": "",
+                                                            "nofollow": "",
+                                                            "custom_attributes": ""
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_team_socialmedia_icon_color": "globals\/colors?id=a185853",
+                                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=a185853"
+                                                        }
+                                                    },
+                                                    {
+                                                        "ekit_team_label": "Email",
+                                                        "ekit_team_icons": {
+                                                            "value": "fas fa-envelope",
+                                                            "library": "fa-solid"
+                                                        },
+                                                        "_id": "003fc25",
+                                                        "ekit_team_link": {
+                                                            "url": "#",
+                                                            "is_external": "",
+                                                            "nofollow": "",
+                                                            "custom_attributes": ""
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_team_socialmedia_icon_color": "globals\/colors?id=a185853",
+                                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=a185853"
+                                                        }
+                                                    }
+                                                ],
+                                                "ekit_team_description": "A small river named Duden flows by their place and supplies it with the necessary",
+                                                "ekit_team_phone": "+1 (859) 254-6589",
+                                                "ekit_team_email": "info@example.com",
+                                                "ekit_team_close_icon_changes": {
+                                                    "value": "icon icon-cross",
+                                                    "library": "ekiticons"
+                                                },
+                                                "ekit_team_background_content_normal_background": "classic",
+                                                "ekit_team_background_content_normal_color": "#E3E3E3",
+                                                "ekit_team_content_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "2",
+                                                    "right": "2",
+                                                    "bottom": "2",
+                                                    "left": "2",
+                                                    "isLinked": true
+                                                },
+                                                "ekit_team_modal_name_margin_bottom": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "ekit_team_modal_position_margin_bottom": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "modal_desc_margin_bottom": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "ekit_team_icon_secondary_color_normal": "#02010100",
+                                                "ekit_team_hover_background_color": "#02010100",
+                                                "__globals__": {
+                                                    "ekit_team_background_content_normal_color": "",
+                                                    "ekit_team_name_typography_typography": "globals\/typography?id=83682a1",
+                                                    "ekit_team_position_typography_typography": "globals\/typography?id=84ca66e",
+                                                    "ekit_team_icon_primary_color": "globals\/colors?id=a185853",
+                                                    "ekit_team_hover_primary_color": "globals\/colors?id=bff7617",
+                                                    "ekit_team_modal_name_typography_typography": "globals\/typography?id=83682a1",
+                                                    "ekit_team_modal_name_color": "globals\/colors?id=dea41e4",
+                                                    "ekit_team_modal_position_typography_typography": "globals\/typography?id=84ca66e",
+                                                    "ekit_team_modal_position_color": "globals\/colors?id=a185853",
+                                                    "modal_desc_font_typography": "globals\/typography?id=b2ce6af",
+                                                    "ekit_team_info_typography_typography": "globals\/typography?id=69c152f"
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "elementskit-team",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "column"
+                                },
+                                {
+                                    "id": "415cd3c2",
+                                    "settings": {
+                                        "_column_size": 25,
+                                        "_inline_size": null,
+                                        "_inline_size_tablet": 50
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "1a6040f5",
+                                            "settings": {
+                                                "ekit_team_style": "long_height_hover",
+                                                "ekit_team_image": {
+                                                    "url": "https:\/\/kits.moxcreative.com\/fonnia\/wp-content\/uploads\/sites\/9\/2021\/09\/img_5-1.png",
+                                                    "id": 650,
+                                                    "alt": "",
+                                                    "source": "library"
+                                                },
+                                                "ekit_team_thumbnail_size": "full",
+                                                "ekit_team_name": "Lewis Ball",
+                                                "ekit_team_position": "Head of Project",
+                                                "ekit_team_short_description": "A small river named Duden flows by their place and supplies it with the necessary",
+                                                "ekit_team_social_icons": [
+                                                    {
+                                                        "ekit_team_label": "Facebook",
+                                                        "_id": "cca66e5",
+                                                        "ekit_team_link": {
+                                                            "url": "#",
+                                                            "is_external": "",
+                                                            "nofollow": "",
+                                                            "custom_attributes": ""
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_color": "globals\/colors?id=a185853",
+                                                            "ekit_team_socialmedia_icon_hover_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=a185853"
+                                                        }
+                                                    },
+                                                    {
+                                                        "ekit_team_label": "Linkedin",
+                                                        "ekit_team_icons": {
+                                                            "value": "icon icon-linkedin",
+                                                            "library": "ekiticons"
+                                                        },
+                                                        "_id": "e2bb9bb",
+                                                        "ekit_team_link": {
+                                                            "url": "#",
+                                                            "is_external": "",
+                                                            "nofollow": "",
+                                                            "custom_attributes": ""
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_team_socialmedia_icon_color": "globals\/colors?id=a185853",
+                                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=a185853"
+                                                        }
+                                                    },
+                                                    {
+                                                        "ekit_team_label": "Email",
+                                                        "ekit_team_icons": {
+                                                            "value": "fas fa-envelope",
+                                                            "library": "fa-solid"
+                                                        },
+                                                        "_id": "003fc25",
+                                                        "ekit_team_link": {
+                                                            "url": "#",
+                                                            "is_external": "",
+                                                            "nofollow": "",
+                                                            "custom_attributes": ""
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_team_socialmedia_icon_color": "globals\/colors?id=a185853",
+                                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_color": "globals\/colors?id=a291686",
+                                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=a185853"
+                                                        }
+                                                    }
+                                                ],
+                                                "ekit_team_description": "A small river named Duden flows by their place and supplies it with the necessary",
+                                                "ekit_team_phone": "+1 (859) 254-6589",
+                                                "ekit_team_email": "info@example.com",
+                                                "ekit_team_close_icon_changes": {
+                                                    "value": "icon icon-cross",
+                                                    "library": "ekiticons"
+                                                },
+                                                "ekit_team_background_content_normal_background": "classic",
+                                                "ekit_team_background_content_normal_color": "#E3E3E3",
+                                                "ekit_team_content_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "2",
+                                                    "right": "2",
+                                                    "bottom": "2",
+                                                    "left": "2",
+                                                    "isLinked": true
+                                                },
+                                                "ekit_team_modal_name_margin_bottom": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "ekit_team_modal_position_margin_bottom": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "modal_desc_margin_bottom": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "ekit_team_icon_secondary_color_normal": "#02010100",
+                                                "ekit_team_hover_background_color": "#02010100",
+                                                "__globals__": {
+                                                    "ekit_team_background_content_normal_color": "",
+                                                    "ekit_team_name_typography_typography": "globals\/typography?id=83682a1",
+                                                    "ekit_team_position_typography_typography": "globals\/typography?id=84ca66e",
+                                                    "ekit_team_icon_primary_color": "globals\/colors?id=a185853",
+                                                    "ekit_team_hover_primary_color": "globals\/colors?id=bff7617",
+                                                    "ekit_team_modal_name_typography_typography": "globals\/typography?id=83682a1",
+                                                    "ekit_team_modal_name_color": "globals\/colors?id=dea41e4",
+                                                    "ekit_team_modal_position_typography_typography": "globals\/typography?id=84ca66e",
+                                                    "ekit_team_modal_position_color": "globals\/colors?id=a185853",
+                                                    "modal_desc_font_typography": "globals\/typography?id=b2ce6af",
+                                                    "ekit_team_info_typography_typography": "globals\/typography?id=69c152f"
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "elementskit-team",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "column"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "section"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        },
+        {
+            "id": "3028fe15",
+            "settings": {
+                "layout": "full_width",
+                "_ob_glider_nav_pos_y_alt": "50% - 25px",
+                "_ob_glider_nav_pos_x_prev_alt": "0%",
+                "_ob_glider_nav_pos_x_next_alt": "0%",
+                "structure": "20",
+                "background_background": "classic",
+                "padding": {
+                    "unit": "em",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "__globals__": {
+                    "background_color": "globals\/colors?id=308e809"
+                }
+            },
+            "elements": [
+                {
+                    "id": "6dcea582",
+                    "settings": {
+                        "_column_size": 50,
+                        "_inline_size": null,
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": true
+                        },
+                        "animation": "fadeInLeft"
+                    },
+                    "elements": [
+                        {
+                            "id": "e6903f5",
+                            "settings": {
+                                "image": {
+                                    "url": "https:\/\/kits.moxcreative.com\/fonnia\/wp-content\/uploads\/sites\/9\/2021\/09\/creative-woman-designer-works-remotely-details-the-concept-of.jpg",
+                                    "id": 87,
+                                    "alt": "Creative woman designer works remotely. Details. The concept of",
+                                    "source": "library"
+                                },
+                                "image_size": "full",
+                                "width": {
+                                    "unit": "%",
+                                    "size": 100,
+                                    "sizes": []
+                                },
+                                "height": {
+                                    "unit": "px",
+                                    "size": 600,
+                                    "sizes": []
+                                },
+                                "object-fit": "cover",
+                                "height_mobile": {
+                                    "unit": "px",
+                                    "size": 200,
+                                    "sizes": []
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "image",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                },
+                {
+                    "id": "6c31fd6f",
+                    "settings": {
+                        "_column_size": 50,
+                        "_inline_size": null,
+                        "padding": {
+                            "unit": "em",
+                            "top": "3",
+                            "right": "3",
+                            "bottom": "3",
+                            "left": "3",
+                            "isLinked": true
+                        },
+                        "padding_mobile": {
+                            "unit": "em",
+                            "top": "2",
+                            "right": "2",
+                            "bottom": "2",
+                            "left": "2",
+                            "isLinked": true
+                        },
+                        "animation": "fadeInDown"
+                    },
+                    "elements": [
+                        {
+                            "id": "3f859603",
+                            "settings": {
+                                "content_width": {
+                                    "unit": "px",
+                                    "size": 550,
+                                    "sizes": []
+                                },
+                                "_ob_bbad_inner_width": "100%",
+                                "_ob_glider_nav_pos_y_alt": "50% - 25px",
+                                "_ob_glider_nav_pos_x_prev_alt": "0%",
+                                "_ob_glider_nav_pos_x_next_alt": "0%"
+                            },
+                            "elements": [
+                                {
+                                    "id": "1122548f",
+                                    "settings": {
+                                        "_column_size": 100,
+                                        "_inline_size": null
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "69e28c96",
+                                            "settings": {
+                                                "title": "Our Capabilities",
+                                                "header_size": "h6"
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "heading",
+                                            "elType": "widget"
+                                        },
+                                        {
+                                            "id": "5b63a898",
+                                            "settings": {
+                                                "title": "Type is what meaning looks like"
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "heading",
+                                            "elType": "widget"
+                                        },
+                                        {
+                                            "id": "7031c526",
+                                            "settings": [],
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "text-editor",
+                                            "elType": "widget"
+                                        },
+                                        {
+                                            "id": "4d021487",
+                                            "settings": {
+                                                "ekit_progressbar_title": "Type Design",
+                                                "ekit_progressbar_percentage": 95,
+                                                "ekit_progressbar_background_background": "classic",
+                                                "ekit_progressbar_track_color_background": "gradient",
+                                                "ekit_progressbar_track_color_gradient_angle": {
+                                                    "unit": "deg",
+                                                    "size": 135,
+                                                    "sizes": []
+                                                },
+                                                "__globals__": {
+                                                    "ekit_progressbar_background_color": "globals\/colors?id=a291686",
+                                                    "ekit_progressbar_track_color_color": "globals\/colors?id=a185853",
+                                                    "ekit_progressbar_track_color_color_b": "globals\/colors?id=91455cb",
+                                                    "ekit_progressbar_title_typography_typography": "globals\/typography?id=520c191",
+                                                    "ekit_progressbar_title_color": "globals\/colors?id=dea41e4",
+                                                    "ekit_progressbar_percent_typography_typography": "globals\/typography?id=69c152f",
+                                                    "ekit_progressbar_percent_color": "globals\/colors?id=dea41e4"
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "elementskit-progressbar",
+                                            "elType": "widget"
+                                        },
+                                        {
+                                            "id": "461d4b22",
+                                            "settings": {
+                                                "ekit_progressbar_title": "Graphic Design",
+                                                "ekit_progressbar_percentage": 91,
+                                                "ekit_progressbar_background_background": "classic",
+                                                "ekit_progressbar_track_color_background": "gradient",
+                                                "ekit_progressbar_track_color_gradient_angle": {
+                                                    "unit": "deg",
+                                                    "size": 135,
+                                                    "sizes": []
+                                                },
+                                                "__globals__": {
+                                                    "ekit_progressbar_background_color": "globals\/colors?id=a291686",
+                                                    "ekit_progressbar_track_color_color": "globals\/colors?id=a185853",
+                                                    "ekit_progressbar_track_color_color_b": "globals\/colors?id=91455cb",
+                                                    "ekit_progressbar_title_typography_typography": "globals\/typography?id=520c191",
+                                                    "ekit_progressbar_title_color": "globals\/colors?id=dea41e4",
+                                                    "ekit_progressbar_percent_typography_typography": "globals\/typography?id=69c152f",
+                                                    "ekit_progressbar_percent_color": "globals\/colors?id=dea41e4"
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "elementskit-progressbar",
+                                            "elType": "widget"
+                                        },
+                                        {
+                                            "id": "3363ecf9",
+                                            "settings": {
+                                                "ekit_progressbar_title": "Illustration ",
+                                                "ekit_progressbar_percentage": 85,
+                                                "ekit_progressbar_background_background": "classic",
+                                                "ekit_progressbar_track_color_background": "gradient",
+                                                "ekit_progressbar_track_color_gradient_angle": {
+                                                    "unit": "deg",
+                                                    "size": 135,
+                                                    "sizes": []
+                                                },
+                                                "__globals__": {
+                                                    "ekit_progressbar_background_color": "globals\/colors?id=a291686",
+                                                    "ekit_progressbar_track_color_color": "globals\/colors?id=a185853",
+                                                    "ekit_progressbar_track_color_color_b": "globals\/colors?id=91455cb",
+                                                    "ekit_progressbar_title_typography_typography": "globals\/typography?id=520c191",
+                                                    "ekit_progressbar_title_color": "globals\/colors?id=dea41e4",
+                                                    "ekit_progressbar_percent_typography_typography": "globals\/typography?id=69c152f",
+                                                    "ekit_progressbar_percent_color": "globals\/colors?id=dea41e4"
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "elementskit-progressbar",
+                                            "elType": "widget"
+                                        },
+                                        {
+                                            "id": "3ad253b9",
+                                            "settings": {
+                                                "ekit_progressbar_title": "3D Design 87",
+                                                "ekit_progressbar_background_background": "classic",
+                                                "ekit_progressbar_track_color_background": "gradient",
+                                                "ekit_progressbar_track_color_gradient_angle": {
+                                                    "unit": "deg",
+                                                    "size": 135,
+                                                    "sizes": []
+                                                },
+                                                "__globals__": {
+                                                    "ekit_progressbar_background_color": "globals\/colors?id=a291686",
+                                                    "ekit_progressbar_track_color_color": "globals\/colors?id=a185853",
+                                                    "ekit_progressbar_track_color_color_b": "globals\/colors?id=91455cb",
+                                                    "ekit_progressbar_title_typography_typography": "globals\/typography?id=520c191",
+                                                    "ekit_progressbar_title_color": "globals\/colors?id=dea41e4",
+                                                    "ekit_progressbar_percent_typography_typography": "globals\/typography?id=69c152f",
+                                                    "ekit_progressbar_percent_color": "globals\/colors?id=dea41e4"
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "elementskit-progressbar",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "column"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "section"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        },
+        {
+            "id": "513d74dc",
+            "settings": {
+                "content_width": {
+                    "unit": "px",
+                    "size": 840,
+                    "sizes": []
+                },
+                "_ob_glider_nav_pos_y_alt": "50% - 25px",
+                "_ob_glider_nav_pos_x_prev_alt": "0%",
+                "_ob_glider_nav_pos_x_next_alt": "0%",
+                "padding": {
+                    "unit": "em",
+                    "top": "7",
+                    "right": "0",
+                    "bottom": "7",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "em",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "animation": "fadeInUp"
+            },
+            "elements": [
+                {
+                    "id": "7e4cfcc3",
+                    "settings": {
+                        "_column_size": 100,
+                        "_inline_size": null,
+                        "padding": {
+                            "unit": "em",
+                            "top": "3",
+                            "right": "3",
+                            "bottom": "3",
+                            "left": "3",
+                            "isLinked": true
+                        },
+                        "padding_mobile": {
+                            "unit": "em",
+                            "top": "2",
+                            "right": "2",
+                            "bottom": "2",
+                            "left": "2",
+                            "isLinked": true
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "863affb",
+                            "settings": {
+                                "title": "Our Team",
+                                "header_size": "h6",
+                                "align": "center"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "17deec3d",
+                            "settings": {
+                                "title": "Typography is a hidden tool of manipulation within society",
+                                "align": "center"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "380fe71",
+                            "settings": {
+                                "editor": "<p>Nibh tristique natoque semper consequat. Quis posuere massa vestibulum mattis nascetur praesent. Hendrerit vehicula vestibulum tempor maximus class. Morbi pulvinar maecenas auctor arcu habitant consequat. Semper suspendisse sapien mauris lacinia. Mauris suscipit et condimentum erat maecenas cubilia. Pretium fermentum faucibus neque felis torquent auctor.<\/p>"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-editor",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        },
+        {
+            "id": "595a118",
+            "settings": {
+                "_ob_glider_nav_pos_y_alt": "50% - 25px",
+                "_ob_glider_nav_pos_x_prev_alt": "0%",
+                "_ob_glider_nav_pos_x_next_alt": "0%",
+                "structure": "20",
+                "background_background": "classic",
+                "background_image": {
+                    "url": "https:\/\/kits.moxcreative.com\/fonnia\/wp-content\/uploads\/sites\/9\/2021\/10\/young-pensive-male-freelance-designer-working-in-comfortable-armchair-at-home.jpg",
+                    "id": 333,
+                    "alt": "Young pensive male freelance designer working in comfortable armchair at home",
+                    "source": "library"
+                },
+                "background_position": "center center",
+                "background_repeat": "no-repeat",
+                "background_size": "cover",
+                "background_overlay_background": "gradient",
+                "padding": {
+                    "unit": "em",
+                    "top": "12",
+                    "right": "0",
+                    "bottom": "12",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "background_overlay_color": "#1D2420",
+                "background_overlay_color_b": "#1D242008",
+                "background_overlay_gradient_angle": {
+                    "unit": "deg",
+                    "size": 115,
+                    "sizes": []
+                },
+                "background_overlay_opacity": {
+                    "unit": "px",
+                    "size": 1,
+                    "sizes": []
+                },
+                "padding_tablet": {
+                    "unit": "em",
+                    "top": "7",
+                    "right": "0",
+                    "bottom": "7",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "em",
+                    "top": "2",
+                    "right": "0",
+                    "bottom": "2",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "animation": "fadeIn",
+                "__globals__": {
+                    "background_overlay_color": "globals\/colors?id=bff7617",
+                    "background_overlay_color_b": ""
+                }
+            },
+            "elements": [
+                {
+                    "id": "7b1a5c08",
+                    "settings": {
+                        "_column_size": 50,
+                        "_inline_size": null,
+                        "padding": {
+                            "unit": "em",
+                            "top": "3",
+                            "right": "3",
+                            "bottom": "3",
+                            "left": "3",
+                            "isLinked": true
+                        },
+                        "animation": "bounceInUp"
+                    },
+                    "elements": [
+                        {
+                            "id": "31f5acc0",
+                            "settings": {
+                                "title": "Join Our Team",
+                                "__globals__": {
+                                    "title_color": "globals\/colors?id=a291686"
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "7590da8f",
+                            "settings": {
+                                "__globals__": {
+                                    "text_color": "globals\/colors?id=a291686"
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-editor",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "1a121c25",
+                            "settings": {
+                                "text": "Contact Us",
+                                "size": "md"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "button",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                },
+                {
+                    "id": "4e4f3510",
+                    "settings": {
+                        "_column_size": 50,
+                        "_inline_size": null
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        }
+    ],
+    "page_settings": {
+        "eael_ext_toc_title": "Table of Contents",
+        "template": "elementor_header_footer"
+    }
+}
